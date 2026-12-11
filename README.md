@@ -1,10 +1,8 @@
 # Personal Expense Tracker
 
-23CSE202 Database Management Systems — Group D16.
-
 A web app for recording income and expenses, organising them into categories,
 setting monthly budgets and viewing reports. The database design follows the
-Phase 3 Database Design Document (`PHASE 3.pdf`).
+Phase 3 Database Design Document 
 
 | Layer    | Technology                     | Where              |
 |----------|--------------------------------|--------------------|
