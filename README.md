@@ -4,17 +4,8 @@ A web app for recording income and expenses, organising them into categories,
 setting monthly budgets and viewing reports. The database design follows the
 Phase 3 Database Design Document 
 
-| Layer    | Technology                     | Where              |
-|----------|--------------------------------|--------------------|
-| Frontend | React + Vite                   | `src/`             |
-| Backend  | Python + Flask (REST API)      | `backend/app.py`   |
-| Database | PostgreSQL                     | `schema.sql`       |
 
-```
-Browser (React)  ──fetch /api/...──▶  Flask (backend/app.py)  ──SQL──▶  PostgreSQL
-```
-
-All SQL is written by hand in `backend/app.py` (no ORM). Every query is
+All SQL is written by hand in `app.py` (no ORM). Every query is
 filtered by the logged-in user's `user_id`.
 
 ## Setup (once)
